@@ -15,7 +15,7 @@ There are several indicators of success for this project. They are listed below:
 
 # Sensor Integration
 Sensors used:
-* AWR1843BOOST - AWR1843 single-chip 76-GHz to 81-GHz automotive radar sensor evaluation module
+* **AWR1843BOOST**- AWR1843 single-chip 76-GHz to 81-GHz automotive radar sensor evaluation module
   * Will be integrated to get the co-ordinates of the human skeleton in regards to the position of the module.
 
 # Wireless Network Communication
