@@ -2,7 +2,7 @@
 
 ## Tu Nguyen (46424154)
 
-## Ethan Pinto ()
+## Ethan Pinto (46422860)
 
 ## James Hudson ()
 
