@@ -5,11 +5,11 @@ This project involves the implementation of a Human Skeleton tracker with mmW Ra
 
 # Key Performance Indicators (KPIs)
 There are several indicators of success for this project. They are listed below:
-* Interfacing with AWR1843 radar sensor module: being able to read the data from the module itself and converting this into meaningful information regarding the skeletal position
-* Wireless communications: able to communicate wirelessly between two nodes using MQTT (or BLE) to transfer the data from the AWR1843 radar sensor module
-* Model Visualisation: providing a realtime 3D visualisation of the skeletal motion of the human body in front of the radar sensor
-* Model Accuracy: having the model accurate such that the skeletal structure being displayed is representative of the current body's motions (30% error margin). 
-* Model Refresh Rate: model refreshes at a sufficient rate. Minimal lag (less than 1 second delay) between user movement and visualisation response. 
+* **Interfacing with AWR1843 radar sensor module**: being able to read the data from the module itself and converting this into meaningful information regarding the skeletal position
+* **Wireless communications**: able to communicate wirelessly between two nodes using MQTT (or BLE) to transfer the data from the AWR1843 radar sensor module
+* **Model Visualisation**: providing a realtime 3D visualisation of the skeletal motion of the human body in front of the radar sensor
+* **Model Accuracy**: having the model accurate such that the skeletal structure being displayed is representative of the current body's motions (30% error margin). 
+* **Model Refresh Rate**: model refreshes at a sufficient rate. Minimal lag (less than 1 second delay) between user movement and visualisation response. 
 
 # System Overview
 
