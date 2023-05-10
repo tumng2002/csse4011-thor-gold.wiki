@@ -3,8 +3,6 @@ This project involves the implementation of a Human Skeleton tracker with mmW Ra
 
 > *esp for the base, what nodes do we need? How can we have 3?*
 
-* Feedback: Specific Measurable Achievable Relevant Time-Bound (SMART).
-
 # Key Performance Indicators (KPIs)
 There are several indicators of success for this project. They are listed below:
 * **Interfacing with AWR1843 radar sensor module**: being able to read the data from the module itself and converting this into meaningful information regarding the skeletal position
@@ -12,6 +10,8 @@ There are several indicators of success for this project. They are listed below:
 * **Model Visualisation**: providing a realtime 3D visualisation of the skeletal motion of the human body in front of the radar sensor
 * **Model Accuracy**: having the model accurate such that the skeletal structure being displayed is representative of the current body's motions (30% error margin). 
 * **Model Refresh Rate**: model refreshes at a sufficient rate. Minimal lag (less than 1 second delay) between user movement and visualisation response. 
+
+* Feedback: Specific Measurable Achievable Relevant Time-Bound (SMART).
 
 # System Overview
 
