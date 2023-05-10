@@ -3,6 +3,8 @@ This project involves the implementation of a Human Skeleton tracker with mmW Ra
 
 > *esp for the base, what nodes do we need? How can we have 3?*
 
+* Feedback: Specific Measurable Achievable Relevant Time-Bound (SMART).
+
 # Key Performance Indicators (KPIs)
 There are several indicators of success for this project. They are listed below:
 * **Interfacing with AWR1843 radar sensor module**: being able to read the data from the module itself and converting this into meaningful information regarding the skeletal position
