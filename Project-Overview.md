@@ -1,5 +1,15 @@
 # Scenario Description
-This project involves the implementation of a Human Skeleton tracker with mmW Radar tracking. The AWR1843 radar sensor module will be used to gather input data regarding the human skeleton. This data will then be run formatted to run through a convolutional neural network (CNN), with the networks outputs being 19 joint points on a human skeleton model. These joint points will then be sent across the cloud using MQTT, to be displayed on a VGA screen that will be controlled with an ESP32-C3. 
+This project involves the implementation of a Human Skeleton tracker with mmW Radar tracking. The AWR1843 radar sensor module will be used to gather input data regarding the human skeleton. This data will then be run formatted to run through a convolutional neural network (CNN), with the networks outputs being 19 joint points on a human skeleton model. When tracking a skeleton, the key points of articulation that can be tracked in order to accurately capture the movement of the body include:
+
+** Head: The top of the neck where it connects to the skull.
+** Shoulders: The point where the upper arm connects to the torso.
+** Elbows: The point where the forearm connects to the upper arm.
+** Wrists: The point where the hand connects to the forearm.
+** Hips: The point where the legs connect to the torso.
+** Knees: The point where the lower leg connects to the upper leg.
+** Ankles: The point where the foot connects to the lower leg.
+
+These joint points will then be sent across the cloud using MQTT, to be displayed on a VGA screen that will be controlled with an ESP32-C3. 
 
 # Key Performance Indicators (KPIs)
 There are several indicators of success for this project. They are listed below:
