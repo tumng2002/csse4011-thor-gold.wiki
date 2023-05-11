@@ -1,5 +1,10 @@
 # Scenario Description
-This project involves the implementation of a Human Skeleton tracker with mmW Radar tracking. The AWR1843 radar sensor module will be used to gather input data regarding the human skeleton in the form of a 5D point cloud. The radar point cloud will then be run formatted to run through a convolutional neural network (CNN), with the networks outputs being a set of 19 3D joint points on a human skeleton model. When tracking a skeleton, the key points of articulation that can be tracked in order to accurately capture the movement of the body include:
+This project involves the implementation of a Human Skeleton tracker with mmW Radar tracking. The AWR1843 radar sensor module will be used to gather input data regarding the human skeleton in the form of a 5D point cloud. Each point consists of the following information:
+* x, y, z spatial coordinates of the point'
+* doppler velocity
+* signal intensity
+
+The radar point cloud will then be run formatted to run through a convolutional neural network (CNN), with the networks outputs being a set of 19 3D joint points on a human skeleton model. When tracking a skeleton, the key points of articulation that can be tracked in order to accurately capture the movement of the body include:
 
 * Head: The top of the neck where it connects to the skull.
 * Shoulders: The point where the upper arm connects to the torso.
