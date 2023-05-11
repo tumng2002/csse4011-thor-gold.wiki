@@ -9,7 +9,7 @@ This project involves the implementation of a Human Skeleton tracker with mmW Ra
 * Knees: The point where the lower leg connects to the upper leg.
 * Ankles: The point where the foot connects to the lower leg.
 
-These joint points will then be sent across the cloud using MQTT, to be displayed on a VGA screen that will be controlled with an ESP32-C3. 
+These joint points will then be sent across the cloud using MQTT, to be displayed on a VGA screen that will be controlled using an ESP32-C3. 
 
 # Key Performance Indicators (KPIs)
 There are several indicators of success for this project. They are listed below:
@@ -30,7 +30,13 @@ The following diagram details the methodology used for the overall system intera
 # Sensor Integration
 Sensors used:
 * **AWR1843BOOST**- AWR1843 single-chip 76-GHz to 81-GHz automotive radar sensor evaluation module
-  * Will be integrated to get the co-ordinates, doppler velocity and intensity of the human skeleton in regards to the position of the module. This data will be then converted into 19 3D co-ordinates indicating the human body joint positions. 
+  * The mmWave radar sensor is a Frequency-Modulated Continuous Wave (FMCW) radar sensor that can detect the range, velocity, and angle of objects.
+  * Ut will be integrated to get the co-ordinates, doppler velocity and intensity of the human skeleton in regards to the position of the module. This data will be then converted into 19 3D co-ordinates indicating the human body joint positions. 
+* To operate the device, we will send configuration info to the device using the CLI via UART and then wait for a response from the AWR1843 which will be organised into a Type Length Value (TLV) structure and sent back to the computer as a packet with a frame header and a TLV:
+<img src="https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/packet.png" alt="TLV Packet Structure" width="300" height="500">
+
+* Each TLV item contains a data type and a payload which contains the information required. For this project, the type identifier that will mainly be used is '1' which corresponds to the Radar's Detected Points. This means that the radar will be sending back an array of detected points where each point is represented by 16 bytes giving position and radial doppler velocity, as shown in the table.
+<img src="https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/table.png" alt="TLV Payload Info" width="400" height="300">
 
 # Wireless Network Communication
 The following diagram outlines the communication messages between nodes.
