@@ -23,4 +23,6 @@ Sensors used:
   * Will be integrated to get the co-ordinates of the human skeleton in regards to the position of the module.
 
 # Wireless Network Communication
+The following diagram outlines the communication messages between nodes.
+![MessageProtocolDiagram](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/Project-Message-Protocol.png)
 TBD, but an idea could be we have two setups, one is for collecting data, the other is for the display. On the collecting data end, we have the AWR radar bringing in data, and then we have a node on that end that sends this data over to another node which is connected up to the ui. Can use MQTT to communicate between the two nodes, since MQTT might actually be better. 
