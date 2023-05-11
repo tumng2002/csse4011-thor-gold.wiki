@@ -4,7 +4,7 @@
 ML Model
 
 ## Ethan Pinto (46422860)
-Communications
+MQTT Communications
 
 ## James Hudson (45878835)
 AWR1843 Implementation
