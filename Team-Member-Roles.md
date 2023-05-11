@@ -4,7 +4,7 @@
 
 ## Ethan Pinto (46422860)
 
-## James Hudson ()
+## James Hudson (45878835)
 
 ## Nick Bassett (45365175)
 
