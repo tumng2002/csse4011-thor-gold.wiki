@@ -7,3 +7,7 @@
 # 10th of May
 * Decided Roles
 * Created specific KPIs
+
+# 11th of May
+* Decided on using Convolution Neural Network provided in MARS project, with pre-trained values
+* Created Block Diagrams and Message Protocol Diagrams
