@@ -15,7 +15,7 @@ There are several indicators of success for this project. They are listed below:
 
 # System Overview
 The following diagram details the methodology used for the overall system interaction.
-![ProjectBlockDiagram](https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/ed589f94-b206-495e-8878-35d80c023ee8)
+![ProjectBlockDiagram](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/d1.png)
 
 # Sensor Integration
 Sensors used:
@@ -24,4 +24,4 @@ Sensors used:
 
 # Wireless Network Communication
 The following diagram outlines the communication messages between nodes.
-![MessageProtocolDiagram](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/Project-Message-Protocol.png)
+![MessageProtocolDiagram](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/d2.png)
