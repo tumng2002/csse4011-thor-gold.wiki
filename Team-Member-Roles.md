@@ -4,7 +4,7 @@
 ML Model
 
 ## Ethan Pinto (46422860)
-MQTT Communications
+I will be handling MQTT communications between ESP32-C3 (connected to the PC) and the ESP32-C3 connected to the VGA monitor.
 
 ## James Hudson (45878835)
 AWR1843 Implementation
