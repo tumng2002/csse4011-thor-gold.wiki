@@ -14,6 +14,7 @@ There are several indicators of success for this project. They are listed below:
 * Feedback: Specific Measurable Achievable Relevant Time-Bound (SMART).
 
 # System Overview
+The following diagram details the methodology used for the overall system interaction.
 ![ProjectBlockDiagram](https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/ed589f94-b206-495e-8878-35d80c023ee8)
 
 # Sensor Integration
