@@ -1,6 +1,6 @@
 # Scenario Description
 This project involves the implementation of a Human Skeleton tracker with mmW Radar tracking. The AWR1843 radar sensor module will be used to gather input data regarding the human skeleton in the form of a 5D point cloud. Each point consists of the following information:
-* x, y, z spatial coordinates of the point'
+* x, y, z spatial coordinates of the point
 * doppler velocity
 * signal intensity
 
