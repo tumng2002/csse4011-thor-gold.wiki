@@ -46,7 +46,7 @@ Sensors used:
 # Data Pre-processing and CNN
 * The input to the MARS model is a 5D time-series point cloud and the output is 3D joint coordinates. The CNN architecture is shown below. 
 ![CNNArchitecture](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/CNNArchitecture.png)
-* Diagram taken from the MARS Doc
+* Ref: (An & Ogras, 2021)
 
 # Wireless Network Communication
 The following diagram outlines the communication messages between nodes.
