@@ -36,7 +36,7 @@ The following diagram details the methodology used for the overall system intera
 Sensors used:
 * **AWR1843BOOST**- AWR1843 single-chip 76-GHz to 81-GHz automotive radar sensor evaluation module
   * The mmWave radar sensor is a Frequency-Modulated Continuous Wave (FMCW) radar sensor that can detect the range, velocity, and angle of objects.
-  * Ut will be integrated to get the co-ordinates, doppler velocity and intensity of the human skeleton in regards to the position of the module. This data will be then converted into 19 3D co-ordinates indicating the human body joint positions. 
+  * It will be integrated to get the coordinates, doppler velocity and intensity of the human skeleton in regards to the position of the module. This data will be then converted into 19 3D co-ordinates indicating the human body joint positions. 
 * To operate the device, we will send configuration info to the device using the CLI via UART and then wait for a response from the AWR1843 which will be organised into a Type Length Value (TLV) structure and sent back to the computer as a packet with a frame header and a TLV:
 <img src="https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/packet.png" alt="TLV Packet Structure" width="300" height="500">
 
