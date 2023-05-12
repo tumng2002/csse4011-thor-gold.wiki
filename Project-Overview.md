@@ -43,6 +43,11 @@ Sensors used:
 * Each TLV item contains a data type and a payload which contains the information required. For this project, the type identifier that will mainly be used is '1' which corresponds to the Radar's Detected Points. This means that the radar will be sending back an array of detected points where each point is represented by 16 bytes giving position and radial doppler velocity, as shown in the table.
 <img src="https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/table.png" alt="TLV Payload Info" width="400" height="300">
 
+# Data Pre-processing and CNN
+* The input to the MARS model is a 5D time-series point cloud and the output is 3D joint coordinates. The CNN architecture is shown below. 
+![CNNArchitecture](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/CNNArchitecture.png)
+* Diagram taken from the MARS Doc
+
 # Wireless Network Communication
 The following diagram outlines the communication messages between nodes.
 ![MessageProtocolDiagram](https://github.com/tumng2002/csse4011-thor-gold/blob/main/diagram/d2.png)
