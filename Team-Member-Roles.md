@@ -2,7 +2,7 @@
 
 ## Tu Nguyen (46424154)
 
-![fface](https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/9aec31e4-a08b-4cf0-b2c7-e5d6fc011179)
+<img src="https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/9aec31e4-a08b-4cf0-b2c7-e5d6fc011179" width=250 height=250>
 
 ML Model
 
