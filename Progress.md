@@ -14,3 +14,6 @@
 
 # 13th of May
 * Added initial code structure for ESP nodes including MQTT Function definitions.
+
+# 17th of May
+* Added shell for VGA
