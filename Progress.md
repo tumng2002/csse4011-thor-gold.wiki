@@ -13,10 +13,12 @@
 * Created Block Diagrams and Message Protocol Diagrams
 
 # 13th of May
-* Added initial code structure for ESP nodes including MQTT Function definitions.
+* Added initial code structure for ESP nodes including MQTT Function definitions
 
 # 17th of May
 * Added shell for VGA
+* Receiving radar data
 
 # 18th of May
 * Added a python visualiser for the skeleton
+* Parsing radar data and inputting into MARS model to obtain 19 joint points
