@@ -17,3 +17,6 @@
 
 # 17th of May
 * Added shell for VGA
+
+# 18th of May
+* Added a python visualiser for the skeleton
