@@ -11,3 +11,6 @@
 # 11th of May
 * Decided on using Convolution Neural Network provided in MARS project, with pre-trained values
 * Created Block Diagrams and Message Protocol Diagrams
+
+# 13th of May
+* Added initial code structure for ESP nodes including MQTT Function definitions.
