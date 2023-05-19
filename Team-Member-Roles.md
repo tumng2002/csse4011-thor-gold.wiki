@@ -14,7 +14,11 @@ I will be handling MQTT communications between ESP32-C3 (connected to the PC) an
 ## James Hudson (45878835)
 AWR1843 Implementation
 
+<img src="https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/9aec31e4-a08b-4cf0-b2c7-e5d6fc011179" width=250 height=250>
+
 ## Nick Bassett (45365175)
 VGA Display viewer
+
+<img src="https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/9aec31e4-a08b-4cf0-b2c7-e5d6fc011179" width=250 height=250>
 
 ## Team Photo
