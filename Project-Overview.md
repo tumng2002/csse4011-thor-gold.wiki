@@ -22,7 +22,7 @@ There are several indicators of success for this project. They are listed below:
 
 * **Wireless communications**: wirelessly transfer the 15 3D joint data points between ESP modules via MQTT.
 
-* **Model Visualisation**: providing a realtime 3D visualisation of the skeletal motion of the human body in front of the radar sensor using a VGA display with data fed from the cloud.
+* **Model Visualisation**: providing a realtime 3D visualisation of the skeletal motion of the human body in front of the radar sensor using a VGA display or onto a 3D display on the PC with data fed from the cloud.
 
 * **Model Accuracy**: having the model accurate such that the skeletal structure being displayed is representative of the current body's motions (30% error margin). 
 * **Model Refresh Rate**: model refreshes at a sufficient rate. Minimal lag (less than 3 second delay) between user movement and visualisation response. 
