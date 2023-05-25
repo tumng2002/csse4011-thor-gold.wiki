@@ -22,3 +22,9 @@
 # 18th of May
 * Added a python visualiser for the skeleton
 * Parsing radar data and inputting into MARS model to obtain 19 joint points
+
+# 23th of May
+* MQTT Setup between two ESP Nodes - both connect to broker and communicate.
+
+# 25th of May
+* UART Setup between PC and ESP Nodes.
