@@ -10,7 +10,6 @@ I will be working on implementing the ML model for the skeleton prediction, and 
 I will be handling the UART interfacing between the PC and the ESP32 nodes, and the MQTT communications between ESP32-C3 (connected to the PC) and the ESP32-C3 (connected to the VGA monitor).
 
 ![1](https://github.com/tumng2002/csse4011-thor-gold/assets/103467034/99116320-a001-420e-b80e-5efe05a63881)
-<img src="https://github.com/tumng2002/csse4011-thor-gold/assets/100106929/9aec31e4-a08b-4cf0-b2c7-e5d6fc011179" width=250 height=250>
 
 ## James Hudson (45878835)
 AWR1843 Implementation
