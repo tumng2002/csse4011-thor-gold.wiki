@@ -25,6 +25,9 @@
 
 # 23th of May
 * MQTT Setup between two ESP Nodes - both connect to broker and communicate.
+* Displaying the skeletal joints on 3D plot
 
 # 25th of May
 * UART Setup between PC and ESP Nodes.
+* Trained own model using MARS CNN with ground truth from webcam
+* Drawing bones joining 3D model
